@@ -13,8 +13,6 @@ git checkout -b "branch-name"
 
 Replace `branch-name` with something like `your-name-homework-1`.
 
-Then complete your homework and add it to the `Homework` folder of the teacher's folder.
-
 Follow the steps in `intro-to-git.pdf`
 
 1. Make sure you are logged into your GitHub account (replace with your name and email)
@@ -33,6 +31,8 @@ git config --global user.email "your@email.com"
 1. Push to GitHub (Replace `branch-name` with your branch name)
 
    `git push origin branch-name`
+
+1. Create a pull request on GitHub
 
 
 ## Common Errors
