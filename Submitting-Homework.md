@@ -24,7 +24,7 @@ git config --global user.email "your@email.com"
 
 1. Add your homework files
 
-   `git add <file-name>`
+   `git add file-name`
 1. Commit your changes
 
    `git commit -m "add homework 1"`
