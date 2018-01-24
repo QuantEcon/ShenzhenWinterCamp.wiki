@@ -39,9 +39,9 @@ git config --global user.email "your@email.com"
 
 **Permission Denied: 403**
 
-You have cloned the **original** repository rather than your **forked** repository. You will need to fix this by copying the URL of your forked repository.
-
-Your forked repository can be found by going to your GitHub profile.
+You have cloned the **original** repository rather than your **forked** repository. You will need to fix this by:
+1. Navigating to your forked repository. Your forked repository can be found by going to your GitHub profile.
+1. Clicking **clone or download** and copying the link.
 ```
 git remote set-url origin URL-HERE
 ```
