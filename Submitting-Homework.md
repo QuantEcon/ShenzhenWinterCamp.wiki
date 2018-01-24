@@ -41,7 +41,7 @@ git config --global user.email "your@email.com"
 
 You have cloned the **original** repository rather than your **forked** repository. You will need to fix this by copying the URL of your forked repository, located in the upper left corner.
 
-Your forked repository can be found here: https://github.com/YOUR-GITHUB-USERNAME?tab=repositories
+Your forked repository can be found by going to your GitHub profile.
 ```
 git remote set-url origin URL-HERE
 ```
