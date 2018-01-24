@@ -6,6 +6,8 @@ To update your repository:
 git remote add upstream https://github.com/QuantEcon/ShenzhenWinterCamp.git
 ```
 1. Switch to main branch
+
    `git checkout master`
 1. Update your repository
+
    `git fetch upstream`
