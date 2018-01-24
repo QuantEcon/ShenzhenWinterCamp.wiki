@@ -11,18 +11,18 @@ git checkout master
 git checkout -b "branch-name"
 ```
 
-Replace `branch-name` with something like `your-name-homework-1`.
+Replace `branch-name` with something like `natasha-watkins-homework-1`.
 
 Follow the steps in `intro-to-git.pdf`
 
 1. Make sure you are logged into your GitHub account (replace with your name and email)
 
 ```
-git config --global user.name "Your Name"
-git config --global user.email "your@email.com"
+git config --global user.name "Natasha Watkins"
+git config --global user.email "tashawatkins@gmail.com"
 ```
 
-1. Add your homework files
+1. Add your homework files. Put your name in the file name, ie. `natasha-watkins-homework1.ipynb`
 
    `git add file-name`
 1. Commit your changes
